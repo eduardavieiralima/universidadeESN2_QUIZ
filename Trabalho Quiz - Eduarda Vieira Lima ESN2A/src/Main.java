@@ -56,21 +56,13 @@ public class Main {
         System.out.println("==================================================");
         System.out.println("                 RESULTADO FINAL");
         System.out.println("==================================================");
-        System.out.println("Total de questões : " + total);
+        
         System.out.println("Acertos           : " + acertos);
-        System.out.println("Erros             : " + (total - acertos));
+        
         System.out.printf("Porcentagem       : %.2f%%%n", porcentagem);
         System.out.println();
 
-        // Mensagem de acordo com o desempenho
-        if (porcentagem >= 70) {
-            System.out.println("Excelente desempenho!");
-        } else if (porcentagem >= 50) {
-            System.out.println("Bom desempenho, continue estudando!");
-        } else {
-            System.out.println("Não desanime, revise o conteúdo e tente novamente!");
-        }
-
+        
         System.out.println();
         System.out.println("Obrigado por participar do Quiz!");
     }
